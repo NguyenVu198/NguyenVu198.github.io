@@ -3,19 +3,267 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Hỗ trợ & Thông tin nhà phát triển</title>
+  <title>NguyenVu198 — Developer Support & Legal</title>
   <style>
-    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; max-width: 720px; margin: 40px auto; padding: 0 20px; line-height: 1.6; color: #222; }
-    .card { background: #f5f7fa; padding: 16px 20px; border-radius: 8px; margin-top: 20px; }
-    a { color: #0066cc; }
+    :root {
+      --bg: #0b1020;
+      --surface: #12192e;
+      --card: #17203a;
+      --text: #eef2ff;
+      --muted: #9fb0d4;
+      --accent: #4f8cff;
+      --accent-soft: rgba(79, 140, 255, 0.14);
+      --border: rgba(255, 255, 255, 0.1);
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: radial-gradient(circle at top, #172447 0%, var(--bg) 58%);
+      color: var(--text);
+      line-height: 1.65;
+      min-height: 100vh;
+      padding: 36px 18px 64px;
+    }
+    .container {
+      max-width: 780px;
+      margin: 0 auto;
+    }
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 16px;
+      margin-bottom: 28px;
+      flex-wrap: wrap;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      font-weight: 700;
+      font-size: 1.05rem;
+      letter-spacing: 0.2px;
+    }
+    .badge {
+      width: 38px;
+      height: 38px;
+      border-radius: 10px;
+      display: grid;
+      place-items: center;
+      background: var(--accent-soft);
+      border: 1px solid rgba(79, 140, 255, 0.35);
+      color: #9ec0ff;
+      font-size: 0.9rem;
+    }
+    .lang-switch {
+      display: inline-flex;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      padding: 4px;
+      gap: 4px;
+    }
+    .lang-btn {
+      border: 0;
+      background: transparent;
+      color: var(--muted);
+      padding: 6px 14px;
+      border-radius: 999px;
+      font-size: 0.875rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: 0.2s ease;
+    }
+    .lang-btn.active {
+      background: var(--accent);
+      color: #fff;
+    }
+    .hero {
+      background: linear-gradient(180deg, rgba(23, 32, 58, 0.95), rgba(18, 25, 46, 0.95));
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 32px 28px;
+      margin-bottom: 20px;
+    }
+    h1 {
+      margin: 0 0 10px;
+      font-size: clamp(1.6rem, 3vw, 2.2rem);
+      line-height: 1.25;
+    }
+    .subtitle {
+      margin: 0;
+      color: var(--muted);
+      font-size: 1rem;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+      gap: 16px;
+      margin-bottom: 20px;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 20px;
+    }
+    .card h2 {
+      margin: 0 0 8px;
+      font-size: 1rem;
+      color: #fff;
+    }
+    .card p {
+      margin: 0 0 12px;
+      color: var(--muted);
+      font-size: 0.93rem;
+    }
+    a.link {
+      color: #8cb4ff;
+      text-decoration: none;
+      font-weight: 600;
+      word-break: break-word;
+    }
+    a.link:hover { text-decoration: underline; }
+    .actions {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+      margin-top: 10px;
+    }
+    .btn {
+      display: inline-block;
+      padding: 9px 14px;
+      border-radius: 10px;
+      font-size: 0.9rem;
+      font-weight: 600;
+      text-decoration: none;
+      border: 1px solid var(--border);
+      color: var(--text);
+      background: var(--surface);
+    }
+    .btn.primary {
+      background: var(--accent);
+      border-color: transparent;
+      color: #fff;
+    }
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.85rem;
+      margin-top: 28px;
+    }
   </style>
 </head>
 <body>
-  <h1>Hỗ trợ nhà phát triển</h1>
-  <p>Cảm ơn bạn đã sử dụng các ứng dụng và trò chơi của chúng tôi. Nếu gặp lỗi hoặc cần hỗ trợ, vui lòng liên hệ qua email bên dưới.</p>
-  <div class="card">
-    <p><strong>Email hỗ trợ:</strong> <a href="mailto:vunguyen198@gmail.com">vunguyen198@gmail.com</a></p>
-    <p><strong>Chính sách quyền riêng tư:</strong> <a href="./privacy.html">Xem tại đây</a></p>
+  <div class="container">
+    <header>
+      <div class="brand">
+        <div class="badge">NV</div>
+        <span>NguyenVu198 Studio</span>
+      </div>
+      <div class="lang-switch" role="group" aria-label="Language switcher">
+        <button id="btn-vi" class="lang-btn active" type="button" onclick="setLang('vi')">Tiếng Việt</button>
+        <button id="btn-en" class="lang-btn" type="button" onclick="setLang('en')">English</button>
+      </div>
+    </header>
+
+    <section class="hero">
+      <h1 id="hero-title">Hỗ trợ nhà phát triển &amp; Pháp lý</h1>
+      <p id="hero-subtitle" class="subtitle">
+        Trang thông tin chính thức cho các ứng dụng và trò chơi iOS độc lập. Vui lòng liên hệ khi cần báo lỗi, góp ý hoặc xác minh thông tin xuất bản.
+      </p>
+      <div class="actions">
+        <a class="btn primary" href="mailto:vunguyen198@gmail.com" id="cta-email">Gửi email hỗ trợ</a>
+        <a class="btn" href="./privacy.html" id="cta-privacy">Chính sách quyền riêng tư</a>
+      </div>
+    </section>
+
+    <div class="grid">
+      <div class="card">
+        <h2 id="support-title">Kênh hỗ trợ</h2>
+        <p id="support-desc">Phản hồi báo lỗi, yêu cầu hoàn tiền/hỗ trợ tài khoản hoặc câu hỏi về bản cập nhật.</p>
+        <a class="link" href="mailto:vunguyen198@gmail.com">vunguyen198@gmail.com</a>
+      </div>
+
+      <div class="card">
+        <h2 id="privacy-title">Quyền riêng tư</h2>
+        <p id="privacy-desc">Chi tiết về cách xử lý dữ liệu kỹ thuật, SDK quảng cáo và mua hàng trong ứng dụng.</p>
+        <a class="link" href="./privacy.html" id="privacy-link">Mở privacy.html →</a>
+      </div>
+
+      <div class="card">
+        <h2 id="ads-title">Xác minh quảng cáo</h2>
+        <p id="ads-desc">Tệp khai báo đối tác quảng cáo được ủy quyền theo chuẩn IAB / Google AdMob.</p>
+        <a class="link" href="./app-ads.txt">app-ads.txt →</a>
+      </div>
+    </div>
+
+    <footer id="footer-text">
+      © 2026 NguyenVu198. All rights reserved.
+    </footer>
   </div>
+
+  <script>
+    const copy = {
+      vi: {
+        lang: "vi",
+        heroTitle: "Hỗ trợ nhà phát triển & Pháp lý",
+        heroSubtitle: "Trang thông tin chính thức cho các ứng dụng và trò chơi iOS độc lập. Vui lòng liên hệ khi cần báo lỗi, góp ý hoặc xác minh thông tin xuất bản.",
+        ctaEmail: "Gửi email hỗ trợ",
+        ctaPrivacy: "Chính sách quyền riêng tư",
+        supportTitle: "Kênh hỗ trợ",
+        supportDesc: "Phản hồi báo lỗi, yêu cầu hỗ trợ hoặc câu hỏi về bản cập nhật.",
+        privacyTitle: "Quyền riêng tư",
+        privacyDesc: "Chi tiết về cách xử lý dữ liệu kỹ thuật, SDK quảng cáo và mua hàng trong ứng dụng.",
+        privacyLink: "Mở privacy.html →",
+        adsTitle: "Xác minh quảng cáo",
+        adsDesc: "Tệp khai báo đối tác quảng cáo được ủy quyền theo chuẩn IAB / Google AdMob.",
+        footer: "© 2026 NguyenVu198. Bảo lưu mọi quyền."
+      },
+      en: {
+        lang: "en",
+        heroTitle: "Developer Support & Legal",
+        heroSubtitle: "Official support and compliance hub for independent iOS apps and games. Reach out for bug reports, feedback, or store verification.",
+        ctaEmail: "Email Support",
+        ctaPrivacy: "Privacy Policy",
+        supportTitle: "Support Contact",
+        supportDesc: "Bug reports, update inquiries, or general assistance for published titles.",
+        privacyTitle: "Privacy Policy",
+        privacyDesc: "How technical telemetry, ad SDKs, and in-app purchases are handled.",
+        privacyLink: "Open privacy.html →",
+        adsTitle: "Ad Verification",
+        adsDesc: "Authorized ad network declaration file following IAB / Google AdMob standards.",
+        footer: "© 2026 NguyenVu198. All rights reserved."
+      }
+    };
+
+    function setLang(lang) {
+      const t = copy[lang] || copy.vi;
+      document.documentElement.lang = t.lang;
+      document.getElementById("hero-title").textContent = t.heroTitle;
+      document.getElementById("hero-subtitle").textContent = t.heroSubtitle;
+      document.getElementById("cta-email").textContent = t.ctaEmail;
+      document.getElementById("cta-privacy").textContent = t.ctaPrivacy;
+      document.getElementById("support-title").textContent = t.supportTitle;
+      document.getElementById("support-desc").textContent = t.supportDesc;
+      document.getElementById("privacy-title").textContent = t.privacyTitle;
+      document.getElementById("privacy-desc").textContent = t.privacyDesc;
+      document.getElementById("privacy-link").textContent = t.privacyLink;
+      document.getElementById("ads-title").textContent = t.adsTitle;
+      document.getElementById("ads-desc").textContent = t.adsDesc;
+      document.getElementById("footer-text").textContent = t.footer;
+
+      document.getElementById("btn-vi").classList.toggle("active", lang === "vi");
+      document.getElementById("btn-en").classList.toggle("active", lang === "en");
+      try { localStorage.setItem("nv_lang", lang); } catch (_) {}
+    }
+
+    (() => {
+      let saved = "vi";
+      try { saved = localStorage.getItem("nv_lang") || (navigator.language?.startsWith("en") ? "en" : "vi"); } catch (_) {}
+      setLang(saved);
+    })();
+  </script>
 </body>
 </html>
