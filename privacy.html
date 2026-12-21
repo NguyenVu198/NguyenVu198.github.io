@@ -3,27 +3,300 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Chính sách quyền riêng tư</title>
+  <title>NguyenVu198 — Privacy Policy</title>
   <style>
-    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; max-width: 720px; margin: 40px auto; padding: 0 20px; line-height: 1.6; color: #222; }
-    h2 { margin-top: 24px; }
+    :root {
+      --bg: #0b1020;
+      --surface: #12192e;
+      --card: #17203a;
+      --text: #eef2ff;
+      --muted: #9fb0d4;
+      --accent: #4f8cff;
+      --accent-soft: rgba(79, 140, 255, 0.14);
+      --border: rgba(255, 255, 255, 0.1);
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: radial-gradient(circle at top, #172447 0%, var(--bg) 58%);
+      color: var(--text);
+      line-height: 1.7;
+      min-height: 100vh;
+      padding: 36px 18px 64px;
+    }
+    .container {
+      max-width: 780px;
+      margin: 0 auto;
+    }
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 16px;
+      margin-bottom: 28px;
+      flex-wrap: wrap;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      font-weight: 700;
+      font-size: 1.05rem;
+      letter-spacing: 0.2px;
+      color: var(--text);
+      text-decoration: none;
+    }
+    .badge {
+      width: 38px;
+      height: 38px;
+      border-radius: 10px;
+      display: grid;
+      place-items: center;
+      background: var(--accent-soft);
+      border: 1px solid rgba(79, 140, 255, 0.35);
+      color: #9ec0ff;
+      font-size: 0.9rem;
+    }
+    .lang-switch {
+      display: inline-flex;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      padding: 4px;
+      gap: 4px;
+    }
+    .lang-btn {
+      border: 0;
+      background: transparent;
+      color: var(--muted);
+      padding: 6px 14px;
+      border-radius: 999px;
+      font-size: 0.875rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: 0.2s ease;
+    }
+    .lang-btn.active {
+      background: var(--accent);
+      color: #fff;
+    }
+    .doc {
+      background: linear-gradient(180deg, rgba(23, 32, 58, 0.95), rgba(18, 25, 46, 0.95));
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 32px 28px;
+    }
+    .back-link {
+      display: inline-block;
+      margin-bottom: 14px;
+      color: #8cb4ff;
+      text-decoration: none;
+      font-size: 0.9rem;
+      font-weight: 600;
+    }
+    .back-link:hover { text-decoration: underline; }
+    h1 {
+      margin: 0 0 6px;
+      font-size: clamp(1.55rem, 3vw, 2.05rem);
+      line-height: 1.25;
+    }
+    .updated {
+      margin: 0 0 24px;
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+    .section {
+      padding: 18px 0;
+      border-top: 1px solid var(--border);
+    }
+    .section h2 {
+      margin: 0 0 8px;
+      font-size: 1.05rem;
+      color: #fff;
+    }
+    .section p {
+      margin: 0 0 10px;
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+    .section ul {
+      margin: 6px 0 0;
+      padding-left: 20px;
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+    .section li { margin-bottom: 6px; }
+    a.link {
+      color: #8cb4ff;
+      text-decoration: none;
+      font-weight: 600;
+      word-break: break-word;
+    }
+    a.link:hover { text-decoration: underline; }
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.85rem;
+      margin-top: 28px;
+    }
   </style>
 </head>
 <body>
-  <h1>Chính sách quyền riêng tư (Privacy Policy)</h1>
-  <p><em>Cập nhật lần cuối: 21/12/2026</em></p>
-  <h2>1. Thu thập dữ liệu</h2>
-  <p>Ứng dụng không yêu cầu đăng nhập hay thu thập thông tin cá nhân trực tiếp. Khi sử dụng dịch vụ bên thứ ba (quảng cáo hoặc phân tích lỗi), các dịch vụ đó có thể thu thập dữ liệu kỹ thuật ẩn danh như loại thiết bị, phiên bản iOS và mã quảng cáo.</p>
-  <h2>2. Dịch vụ bên thứ ba</h2>
-  <ul>
-    <li>Google AdMob (quảng cáo)</li>
-    <li>Apple App Store / StoreKit (thanh toán trong ứng dụng)</li>
-  </ul>
-  <h2>3. Mục đích sử dụng</h2>
-  <p>Dữ liệu kỹ thuật chỉ dùng để đảm bảo ứng dụng hoạt động ổn định, cải thiện trải nghiệm và hiển thị quảng cáo phù hợp (nếu bạn cấp quyền ATT trên iOS).</p>
-  <h2>4. Quyền riêng tư của trẻ em</h2>
-  <p>Chúng tôi không cố ý thu thập dữ liệu cá nhân từ trẻ em dưới 13 tuổi.</p>
-  <h2>5. Liên hệ</h2>
-  <p>Mọi thắc mắc vui lòng gửi về: <a href="mailto:vunguyen198@gmail.com">vunguyen198@gmail.com</a></p>
+  <div class="container">
+    <header>
+      <a class="brand" href="./index.html">
+        <div class="badge">NV</div>
+        <span>NguyenVu198 Studio</span>
+      </a>
+      <div class="lang-switch" role="group" aria-label="Language switcher">
+        <button id="btn-vi" class="lang-btn active" type="button" onclick="setLang('vi')">Tiếng Việt</button>
+        <button id="btn-en" class="lang-btn" type="button" onclick="setLang('en')">English</button>
+      </div>
+    </header>
+
+    <main class="doc">
+      <a class="back-link" href="./index.html" id="back-link">← Quay lại trang hỗ trợ</a>
+      <h1 id="page-title">Chính sách quyền riêng tư</h1>
+      <p class="updated" id="updated-at">Cập nhật lần cuối: 21/12/2026</p>
+
+      <div class="section">
+        <h2 id="s1-title">1. Thông tin chúng tôi thu thập</h2>
+        <p id="s1-body">
+          Các ứng dụng và trò chơi của NguyenVu198 Studio không yêu cầu bạn tạo tài khoản hay cung cấp trực tiếp thông tin định danh cá nhân (như họ tên, số điện thoại hoặc địa chỉ). Khi ứng dụng tích hợp dịch vụ của bên thứ ba, một số dữ liệu kỹ thuật ẩn danh (như loại thiết bị, phiên bản iOS, nhật ký lỗi và mã định danh quảng cáo) có thể được thu thập tự động.
+        </p>
+      </div>
+
+      <div class="section">
+        <h2 id="s2-title">2. Dịch vụ bên thứ ba</h2>
+        <p id="s2-body">Tùy theo từng ứng dụng, chúng tôi có thể sử dụng các SDK sau:</p>
+        <ul>
+          <li id="s2-i1">Google AdMob — hiển thị quảng cáo (bị giới hạn theo lựa chọn ATT của bạn trên iOS).</li>
+          <li id="s2-i2">Apple App Store / StoreKit — xử lý thanh toán mua hàng trong ứng dụng (IAP).</li>
+        </ul>
+      </div>
+
+      <div class="section">
+        <h2 id="s3-title">3. Mục đích sử dụng dữ liệu</h2>
+        <ul>
+          <li id="s3-i1">Duy trì độ ổn định, sửa lỗi và cải thiện hiệu năng ứng dụng.</li>
+          <li id="s3-i2">Hiển thị quảng cáo phù hợp khi bạn đồng ý cấp quyền theo dõi (App Tracking Transparency).</li>
+          <li id="s3-i3">Xác nhận và khôi phục các gói mua hàng trong ứng dụng.</li>
+        </ul>
+      </div>
+
+      <div class="section">
+        <h2 id="s4-title">4. Quyền kiểm soát của người dùng</h2>
+        <p id="s4-body">
+          Bạn có thể thay đổi quyền theo dõi quảng cáo bất cứ lúc nào trong phần Cài đặt iOS → Quyền riêng tư &amp; Bảo mật → Theo dõi.
+        </p>
+      </div>
+
+      <div class="section">
+        <h2 id="s5-title">5. Quyền riêng tư của trẻ em</h2>
+        <p id="s5-body">
+          Chúng tôi không cố ý thu thập thông tin cá nhân từ trẻ em dưới 13 tuổi. Nếu bạn phát hiện trẻ em đã cung cấp dữ liệu cá nhân thông qua ứng dụng, vui lòng liên hệ để chúng tôi hỗ trợ xử lý.
+        </p>
+      </div>
+
+      <div class="section">
+        <h2 id="s6-title">6. Liên hệ</h2>
+        <p>
+          <span id="s6-prefix">Mọi câu hỏi về chính sách quyền riêng tư, vui lòng gửi email tới:</span>
+          <a class="link" href="mailto:vunguyen198@gmail.com">vunguyen198@gmail.com</a>
+        </p>
+      </div>
+    </main>
+
+    <footer id="footer-text">
+      © 2026 NguyenVu198. Bảo lưu mọi quyền.
+    </footer>
+  </div>
+
+  <script>
+    const copy = {
+      vi: {
+        lang: "vi",
+        backLink: "← Quay lại trang hỗ trợ",
+        pageTitle: "Chính sách quyền riêng tư",
+        updatedAt: "Cập nhật lần cuối: 21/12/2026",
+        s1Title: "1. Thông tin chúng tôi thu thập",
+        s1Body: "Các ứng dụng và trò chơi của NguyenVu198 Studio không yêu cầu bạn tạo tài khoản hay cung cấp trực tiếp thông tin định danh cá nhân (như họ tên, số điện thoại hoặc địa chỉ). Khi ứng dụng tích hợp dịch vụ của bên thứ ba, một số dữ liệu kỹ thuật ẩn danh (như loại thiết bị, phiên bản iOS, nhật ký lỗi và mã định danh quảng cáo) có thể được thu thập tự động.",
+        s2Title: "2. Dịch vụ bên thứ ba",
+        s2Body: "Tùy theo từng ứng dụng, chúng tôi có thể sử dụng các SDK sau:",
+        s2i1: "Google AdMob — hiển thị quảng cáo (tuân theo lựa chọn ATT của bạn trên iOS).",
+        s2i2: "Apple App Store / StoreKit — xử lý thanh toán mua hàng trong ứng dụng (IAP).",
+        s3Title: "3. Mục đích sử dụng dữ liệu",
+        s3i1: "Duy trì độ ổn định, sửa lỗi và cải thiện hiệu năng ứng dụng.",
+        s3i2: "Hiển thị quảng cáo phù hợp khi bạn đồng ý cấp quyền theo dõi (App Tracking Transparency).",
+        s3i3: "Xác nhận và khôi phục các gói mua hàng trong ứng dụng.",
+        s4Title: "4. Quyền kiểm soát của người dùng",
+        s4Body: "Bạn có thể thay đổi quyền theo dõi quảng cáo bất cứ lúc nào trong phần Cài đặt iOS → Quyền riêng tư & Bảo mật → Theo dõi.",
+        s5Title: "5. Quyền riêng tư của trẻ em",
+        s5Body: "Chúng tôi không cố ý thu thập thông tin cá nhân từ trẻ em dưới 13 tuổi. Nếu bạn phát hiện trẻ em đã cung cấp dữ liệu cá nhân thông qua ứng dụng, vui lòng liên hệ để chúng tôi hỗ trợ xử lý.",
+        s6Title: "6. Liên hệ",
+        s6Prefix: "Mọi câu hỏi về chính sách quyền riêng tư, vui lòng gửi email tới: ",
+        footer: "© 2026 NguyenVu198. Bảo lưu mọi quyền."
+      },
+      en: {
+        lang: "en",
+        backLink: "← Back to Support",
+        pageTitle: "Privacy Policy",
+        updatedAt: "Last updated: December 21, 2026",
+        s1Title: "1. Information We Collect",
+        s1Body: "Apps and games published by NguyenVu198 Studio do not require account registration or direct submission of personal identifiers (such as name, phone number, or physical address). When third-party services are integrated, limited technical data (such as device model, iOS version, crash logs, and advertising identifiers) may be collected automatically.",
+        s2Title: "2. Third-Party Services",
+        s2Body: "Depending on the app, we may use the following SDKs:",
+        s2i1: "Google AdMob — ad delivery (respecting your iOS ATT choice).",
+        s2i2: "Apple App Store / StoreKit — processing in-app purchases (IAP).",
+        s3Title: "3. How Data Is Used",
+        s3i1: "Maintain stability, fix bugs, and improve app performance.",
+        s3i2: "Serve relevant ads when you grant App Tracking Transparency permission.",
+        s3i3: "Verify and restore in-app purchases.",
+        s4Title: "4. Your Privacy Controls",
+        s4Body: "You can change tracking permissions at any time in iOS Settings → Privacy & Security → Tracking.",
+        s5Title: "5. Children's Privacy",
+        s5Body: "We do not knowingly collect personal information from children under 13. If you believe a child has provided personal data through our apps, please contact us so we can review and address it.",
+        s6Title: "6. Contact",
+        s6Prefix: "If you have any questions about this Privacy Policy, please email: ",
+        footer: "© 2026 NguyenVu198. All rights reserved."
+      }
+    };
+
+    function setLang(lang) {
+      const t = copy[lang] || copy.vi;
+      document.documentElement.lang = t.lang;
+      document.getElementById("back-link").textContent = t.backLink;
+      document.getElementById("page-title").textContent = t.pageTitle;
+      document.getElementById("updated-at").textContent = t.updatedAt;
+      document.getElementById("s1-title").textContent = t.s1Title;
+      document.getElementById("s1-body").textContent = t.s1Body;
+      document.getElementById("s2-title").textContent = t.s2Title;
+      document.getElementById("s2-body").textContent = t.s2Body;
+      document.getElementById("s2-i1").textContent = t.s2i1;
+      document.getElementById("s2-i2").textContent = t.s2i2;
+      document.getElementById("s3-title").textContent = t.s3Title;
+      document.getElementById("s3-i1").textContent = t.s3i1;
+      document.getElementById("s3-i2").textContent = t.s3i2;
+      document.getElementById("s3-i3").textContent = t.s3i3;
+      document.getElementById("s4-title").textContent = t.s4Title;
+      document.getElementById("s4-body").textContent = t.s4Body;
+      document.getElementById("s5-title").textContent = t.s5Title;
+      document.getElementById("s5-body").textContent = t.s5Body;
+      document.getElementById("s6-title").textContent = t.s6Title;
+      document.getElementById("s6-prefix").textContent = t.s6Prefix;
+      document.getElementById("footer-text").textContent = t.footer;
+
+      document.getElementById("btn-vi").classList.toggle("active", lang === "vi");
+      document.getElementById("btn-en").classList.toggle("active", lang === "en");
+      try { localStorage.setItem("nv_lang", lang); } catch (_) {}
+    }
+
+    (() => {
+      let saved = "vi";
+      try { saved = localStorage.getItem("nv_lang") || (navigator.language?.startsWith("en") ? "en" : "vi"); } catch (_) {}
+      setLang(saved);
+    })();
+  </script>
 </body>
 </html>
